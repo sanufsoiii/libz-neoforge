@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+Bundled Third-Party Library:
+Jankson 1.2.0 (blue.endless:jankson:1.2.0, https://github.com/falkreon/Jankson)
+Copyright (c) 2018-2025 Falkreon (Isaac Ellingson), licensed under the MIT License
+(full text included in LICENSE_jankson).

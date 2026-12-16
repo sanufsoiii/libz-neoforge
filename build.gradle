@@ -109,6 +109,7 @@ tasks.withType(JavaCompile).configureEach {
 
 jar {
     from('LICENSE') { rename { "${it}_libz" } }
+    from('LICENSE_jankson')
 }
 
 // LevelZ (../../levelz/port) consumes this from mavenLocal: ./gradlew publishToMavenLocal

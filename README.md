@@ -48,5 +48,5 @@ repository instead: https://github.com/sanufsoiii/libz-neoforge/issues
 
 - LibZ was created by **Globox_Z**: https://github.com/Globox1997/LibZ. All design, art and names belong to them.
 - This port is not affiliated with or endorsed by the original author.
-- Code and assets: **MIT**, same as the original (see `LICENSE`).
+- Code and assets: **MIT**, same as the original (see `LICENSE`). Bundled Jankson 1.2.0 (by Falkreon) is also licensed under MIT (see `LICENSE_jankson`).
 - Folder `_excluded/` keeps original Fabric-only code (ModMenu integration) for reference; it is not compiled.

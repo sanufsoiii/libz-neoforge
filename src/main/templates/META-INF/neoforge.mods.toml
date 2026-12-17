@@ -10,6 +10,7 @@ displayName="${mod_name}"
 displayURL="https://github.com/sanufsoiii/libz-neoforge"
 authors="${mod_authors}"
 credits="Original mod by Globox_Z"
+logoFile="assets/libz/icon.png"
 description='''${mod_description}'''
 
 [[mixins]]
